@@ -2,7 +2,7 @@
   "name": "remotefarm",
   "displayName": "RemoteFarm",
   "version": "1.0.0",
-  "description": "Keep your farm records in RemoteFarm from a conversation: see what is due, log hive inspections and honey harvests, record livestock health, track farm income and expenses, and log crop work.",
+  "description": "Keep your farm records in RemoteFarm from a conversation: set up fields, crops, livestock and hives, see what is due, log hive inspections and honey harvests, record livestock health, breeding and production, track farm income and expenses, log crop work and keep worker leave.",
   "author": {
     "name": "RemoteFarm",
     "url": "https://remotefarm.co"
