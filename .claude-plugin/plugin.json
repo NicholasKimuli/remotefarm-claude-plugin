@@ -1,0 +1,21 @@
+{
+  "name": "remotefarm",
+  "displayName": "RemoteFarm",
+  "version": "1.0.0",
+  "description": "Keep your farm records in RemoteFarm from a conversation: see what is due, log hive inspections and honey harvests, record livestock health, track farm income and expenses, and log crop work.",
+  "author": {
+    "name": "RemoteFarm",
+    "url": "https://remotefarm.co"
+  },
+  "homepage": "https://remotefarm.co/docs/connect-ai",
+  "privacyPolicyUrl": "https://remotefarm.co/terms#privacy-policy",
+  "license": "MIT",
+  "keywords": [
+    "farm",
+    "agriculture",
+    "livestock",
+    "beekeeping",
+    "crops",
+    "farm records"
+  ]
+}

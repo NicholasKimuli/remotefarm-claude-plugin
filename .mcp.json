@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "remotefarm": {
+      "type": "http",
+      "url": "https://remotefarm.co/mcp"
+    }
+  }
+}
