@@ -1,6 +1,6 @@
 # RemoteFarm for Claude
 
-RemoteFarm is a farm management app for crops, livestock, bees, finances, tasks and workers. This plugin connects Claude to your RemoteFarm account and adds skills that teach Claude the everyday farm workflows: checking what is due, logging hive inspections and honey harvests, keeping livestock health records, recording income and expenses, and logging crop work.
+RemoteFarm is a farm management app for crops, livestock, bees, finances, tasks and workers. This plugin connects Claude to your RemoteFarm account and adds skills that teach Claude the everyday farm workflows: setting up fields, crops, livestock and hives, checking what is due, logging hive inspections and honey harvests, keeping livestock health, breeding and production records, recording income and expenses, logging crop work, and keeping worker leave.
 
 ## What you need
 
@@ -29,21 +29,28 @@ Talk to Claude the way you would talk to a farm manager. For example:
 - "How much did the farm earn and spend last month, by category?"
 - "The beans on North Field started flowering."
 - "Remind me to spray the tomatoes next Monday."
+- "Add a new paddock by the river, about 2 hectares."
+- "Daisy was served by the neighbour's bull on Monday."
+- "We collected 14 litres of milk from Bella this morning."
+- "John is off sick today."
 
-The plugin has five skills:
+The plugin has eight skills:
 
 | Skill | What it does |
 |-------|--------------|
+| `farm-setup` | Adds crop fields, pastures, planting seasons, crops, livestock, herds and flocks, hives and colonies, and changes fields. |
 | `farm-whats-due` | Gives a short daily or weekly view of overdue and upcoming tasks, vaccinations and worker leave. |
-| `beehive-records` | Logs hive inspections, honey harvests and changes to a colony. |
-| `livestock-health` | Logs vaccinations, treatments and weights for single animals and whole groups. |
+| `beehive-records` | Logs hive inspections and honey harvests, and changes colonies, hives and harvests. |
+| `livestock-health` | Logs vaccinations, treatments and weights for single livestock and whole groups. |
+| `livestock-records` | Logs breeding, births, deaths, feeding, moves and production, and keeps herd and flock counts. |
 | `farm-finances` | Records income and expenses and answers money questions with totals. |
-| `crop-records` | Logs growth stages, sprays and fertiliser, and harvests. |
+| `crop-records` | Logs growth stages, sprays and fertiliser, and harvests, sets up care plans and changes crops. |
+| `farm-workers` | Adds and changes farm workers and logs their leave. |
 
 ## What the plugin can and cannot do
 
 - The tools add and update farm records.
-- One tool removes something: recording an animal sale takes the sold animal off the farm. Claude asks before it records a sale.
+- One tool removes something: recording a livestock sale takes the sold livestock off the farm. Claude asks before it records a sale, and before it changes a record.
 - No tool deletes a record.
 - No tool makes a payment or moves money. A financial record is an entry in the farm's books only.
 
